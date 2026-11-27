@@ -12,27 +12,27 @@ The course offered hands-on experience with Classification, Support Vector Machi
 
 ### Skills Developed
 
-  The following technical skills were developed through the course projects:
+ - The following technical skills were developed through the course projects:
   
-  Data preprocessing and data cleaning.
+ - Data preprocessing and data cleaning.
   
-  Exploratory data analysis and visualization.
+ - Exploratory data analysis and visualization.
   
-  Feature selection and dimensionality reduction.
+ - Feature selection and dimensionality reduction.
   
-  Classification model development and evaluation.
+ - Classification model development and evaluation.
   
-  Support Vector Machine implementation and tuning.
+ - Support Vector Machine implementation and tuning.
   
-  Decision tree model development.
+ - Decision tree model development.
   
-  Artificial neural network implementation.
+ - Artificial neural network implementation.
   
-  Natural Language Processing techniques.
+ - Natural Language Processing techniques.
   
-  Model performance evaluation and comparison.
+ - Model performance evaluation and comparison.
   
-  Python programming and machine learning workflows.
+ - Python programming and machine learning workflows.
 
 ### How These Projects Prepare Me for Real-World Machine Learning Tasks
 
